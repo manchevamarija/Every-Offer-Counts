@@ -1,0 +1,6 @@
+type,n,first_sql,first_naive,first_mix,gemma_first_sql,gemma_first_naive,gemma_first_mix,main_sql,main_naive,main_mix
+ranks,20,15,0,0,13,1,0,14,1,2
+groups,18,7,0,0,1,0,0,8,0,1
+number,14,10,4,3,1,0,0,9,7,7
+offers,10,5,0,0,1,0,0,7,0,1
+stores,9,9,5,5,1,0,0,6,5,6

@@ -1,0 +1,10 @@
+system,exact,percent,unusable
+first_sql,46,64.8,4
+first_naive,9,12.7,0
+first_mix,8,11.3,0
+gemma_first_sql,17,23.9,32
+gemma_first_naive,1,1.4,42
+gemma_first_mix,0,0.0,51
+main_sql,44,62.0,4
+main_naive,13,18.3,0
+main_mix,17,23.9,1

@@ -1,0 +1,4 @@
+configuration,questions,model_calls,prompt_tokens
+main_sql,71,110,191294
+main_naive,71,71,783998
+main_mix,71,143,882675

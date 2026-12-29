@@ -1,0 +1,13 @@
+first,second,pp,low95,high95,first_only,second_only,p_exact,p_holm_main,p_family
+first_sql,first_naive,52.1,37.0,63.8,40,3,3.0213413992896676e-09,,1.52587890625e-05
+first_sql,first_mix,53.5,40.2,63.9,38,0,7.275957614183426e-12,,3.814697265625e-06
+first_mix,first_naive,-1.4,-10.0,7.1,3,4,1.0,,1.0
+gemma_first_sql,gemma_first_naive,22.5,12.5,33.6,16,0,3.0517578125e-05,,0.0001220703125
+gemma_first_sql,gemma_first_mix,23.9,14.1,35.0,17,0,1.52587890625e-05,,6.103515625e-05
+gemma_first_mix,gemma_first_naive,-1.4,-7.6,3.9,0,1,1.0,,1.0
+main_sql,main_naive,43.7,27.9,56.4,36,5,7.84157236921601e-07,2.352471710764803e-06,0.0002899169921875
+main_sql,main_mix,38.0,22.0,51.4,33,6,1.429926123819314e-05,2.859852247638628e-05,0.0005340576171875
+main_mix,main_naive,5.6,-1.8,13.4,5,1,0.21875,0.21875,0.3125
+first_sql,gemma_first_sql,40.8,26.2,52.8,32,3,4.176981747150421e-07,,1.52587890625e-05
+first_naive,gemma_first_naive,11.3,2.6,21.1,9,1,0.021484375,,0.0078125
+first_mix,gemma_first_mix,11.3,3.8,20.7,8,0,0.0078125,,0.0078125

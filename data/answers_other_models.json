@@ -1,0 +1,2330 @@
+{
+ "gemma_first_mix": {
+  "N01": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N02": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N03": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N04": {
+   "error": true,
+   "groups": {
+    "unknown-store-m1": 38980,
+    "unknown-store-m2": 36980,
+    "unknown-store-m3": 47980
+   },
+   "ids": [
+    "v2-S4-0e33473fb98a",
+    "v2-S4-c307ecebda52",
+    "v2-S4-d568c5841dad"
+   ],
+   "number": 3,
+   "ranks": [
+    [
+     "v2-S4-0e33473fb98a"
+    ],
+    [
+     "v2-S4-c307ecebda52"
+    ],
+    [
+     "v2-S4-d568c5841dad"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N05": {
+   "error": true,
+   "groups": {
+    "S4": 5
+   },
+   "number": 5,
+   "ranks": [
+    []
+   ],
+   "status": "ok",
+   "stores": [
+    "unknown-store-m4"
+   ],
+   "unknown_answer_sources": 1
+  },
+  "N06": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N07": {
+   "error": true,
+   "ids": [
+    "v2-S4-0e33473fb98a",
+    "v2-S4-28a52bed82bf",
+    "v2-S4-3b132f76f2e9",
+    "v2-S4-d568c5841dad"
+   ],
+   "number": 4,
+   "ranks": [
+    [
+     "v2-S4-3b132f76f2e9",
+     "v2-S4-d568c5841dad",
+     "v2-S4-0e33473fb98a",
+     "v2-S4-28a52bed82bf"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N08": {
+   "ids": [
+    "v2-S1-e077002fa5d7",
+    "v2-S2-6078097263e8",
+    "v2-S4-d568c5841dad"
+   ],
+   "ranks": [
+    [],
+    [],
+    []
+   ],
+   "status": "absent",
+   "unknown_answer_sources": 0
+  },
+  "N09": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N10": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N11": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N12": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N13": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N14": {
+   "error": true,
+   "ids": [
+    "v2-S4-28060f1503e4",
+    "v2-S4-3dedc922ea61",
+    "v2-S4-5e5b1f5d6ebd",
+    "v2-S4-9688877aa675",
+    "v2-S4-a7329a35134c",
+    "v2-S4-b5ee461a2b5b",
+    "v2-S4-e6d99a5a6091",
+    "v2-S4-e997efb6600e"
+   ],
+   "number": 8,
+   "ranks": [
+    [
+     "v2-S4-e6d99a5a6091",
+     "v2-S4-e997efb6600e",
+     "v2-S4-a7329a35134c",
+     "v2-S4-9688877aa675",
+     "v2-S4-b5ee461a2b5b",
+     "v2-S4-28060f1503e4",
+     "v2-S4-3dedc922ea61",
+     "v2-S4-5e5b1f5d6ebd"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N15": {
+   "error": true,
+   "groups": {
+    "unknown-store-m1": 25480,
+    "unknown-store-m2": 30980,
+    "unknown-store-m3": 38980
+   },
+   "ids": [
+    "v2-S1-8ba75312ce11",
+    "v2-S1-e077002fa5d7",
+    "v2-S4-0e33473fb98a",
+    "v2-S4-457b15c0fd0e",
+    "v2-S4-91bf6112fae7",
+    "v2-S4-a7329a35134c",
+    "v2-S4-e6d99a5a6091"
+   ],
+   "ranks": [
+    [
+     "v2-S4-a7329a35134c"
+    ],
+    [
+     "v2-S4-91bf6112fae7"
+    ],
+    [
+     "v2-S4-0e33473fb98a"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4",
+    "S1"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N16": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N17": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N18": {
+   "error": true,
+   "groups": {
+    "unknown-store-m1": 95790.0,
+    "unknown-store-m2": 80090.0,
+    "unknown-store-m3": 73980.0
+   },
+   "ids": [
+    "v2-S2-8d16b99d02ae",
+    "v2-S2-a9d8beefe54f",
+    "v2-S4-e6d99a5a6091"
+   ],
+   "number": 3,
+   "ranks": [
+    [
+     "v2-S2-8d16b99d02ae"
+    ],
+    [
+     "v2-S2-a9d8beefe54f"
+    ],
+    [
+     "v2-S4-e6d99a5a6091"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4",
+    "S2"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N19": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N20": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N21": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N22": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N23": {
+   "error": true,
+   "groups": {
+    "S1": 61750.0,
+    "S2": 76604.5,
+    "S4": 41480.0
+   },
+   "status": "absent",
+   "stores": [
+    "S4",
+    "S1",
+    "S2"
+   ],
+   "unknown_answer_sources": 3
+  },
+  "N24": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N25": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N26": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N27": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N28": {
+   "error": true,
+   "ids": [
+    "v2-S4-0e33473fb98a",
+    "v2-S4-3dedc922ea61",
+    "v2-S4-457b15c0fd0e",
+    "v2-S4-a561c8f25c1d"
+   ],
+   "number": 4,
+   "ranks": [
+    [
+     "v2-S4-a561c8f25c1d",
+     "v2-S4-3dedc922ea61",
+     "v2-S4-457b15c0fd0e",
+     "v2-S4-0e33473fb98a"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N29": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N30": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N31": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N32": {
+   "groups": {
+    "unknown-store-m1": 27999,
+    "unknown-store-m2": 24999,
+    "unknown-store-m3": 26999
+   },
+   "ids": [
+    "v2-S5-0495b26146e2",
+    "v2-S5-ef5fcda6dabd",
+    "v2-S5-f36705fcd827"
+   ],
+   "number": 3,
+   "ranks": [
+    [
+     "v2-S5-f36705fcd827"
+    ],
+    [
+     "v2-S5-ef5fcda6dabd"
+    ],
+    [
+     "v2-S5-0495b26146e2"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N33": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N34": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N35": {
+   "error": true,
+   "ids": [
+    "v2-S5-ef5fcda6dabd",
+    "v2-S5-f36705fcd827"
+   ],
+   "status": "absent",
+   "stores": [
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N36": {
+   "error": true,
+   "groups": {
+    "unknown-store-m1": 11990,
+    "unknown-store-m2": 17999,
+    "unknown-store-m3": 142999
+   },
+   "ids": [
+    "v2-S1-f6029f004703",
+    "v2-S3-f361318bba4d",
+    "v2-S5-b478a2228b93"
+   ],
+   "number": 3,
+   "ranks": [
+    [
+     "v2-S3-f361318bba4d"
+    ],
+    [
+     "v2-S5-b478a2228b93"
+    ],
+    [
+     "v2-S1-f6029f004703"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S1",
+    "S3",
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N37": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N38": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N39": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N40": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N41": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N42": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N43": {
+   "groups": {
+    "unknown-store-m1": 15195.0,
+    "unknown-store-m2": 50890.0,
+    "unknown-store-m3": 142999.0
+   },
+   "ids": [
+    "v2-S1-f6029f004703",
+    "v2-S1-fad29518a0ab",
+    "v2-S2-88f092b98823"
+   ],
+   "number": 3,
+   "ranks": [
+    [
+     "v2-S1-fad29518a0ab"
+    ],
+    [
+     "v2-S2-88f092b98823"
+    ],
+    [
+     "v2-S1-f6029f004703"
+    ]
+   ],
+   "status": "absent",
+   "stores": [
+    "S1",
+    "S2"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N44": {
+   "error": true,
+   "groups": {
+    "S1": 78647.0,
+    "S2": 81140.0,
+    "S5": 142999.0
+   },
+   "status": "ok",
+   "stores": [
+    "S1",
+    "S2",
+    "S5"
+   ],
+   "unknown_answer_sources": 3
+  },
+  "N45": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N46": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N47": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N48": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N49": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N50": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N51": {
+   "error": true,
+   "ids": [
+    "v2-S4-144b81be1d1c",
+    "v2-S4-a7329a35134c"
+   ],
+   "ranks": [
+    [
+     "v2-S4-a7329a35134c"
+    ],
+    [
+     "v2-S4-144b81be1d1c"
+    ]
+   ],
+   "status": "absent",
+   "unknown_answer_sources": 0
+  },
+  "N52": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N53": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N54": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N55": {
+   "groups": {
+    "unknown-store-m1": 63690.0,
+    "unknown-store-m2": 62980.0,
+    "unknown-store-m3": 50990.0
+   },
+   "number": 3,
+   "ranks": [
+    [],
+    [],
+    []
+   ],
+   "status": "ok",
+   "stores": [
+    "S4",
+    "S1",
+    "S5"
+   ],
+   "unknown_answer_sources": 4
+  },
+  "N56": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N57": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N58": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N59": {
+   "groups": {
+    "unknown-store-m1": 11331,
+    "unknown-store-m2": 12246,
+    "unknown-store-m3": 17090
+   },
+   "ids": [
+    "v2-S1-13475fc34d1b",
+    "v2-S1-4209f4d57513",
+    "v2-S1-79e0d9f076ff",
+    "v2-S1-faff93e53b72"
+   ],
+   "ranks": [
+    [
+     "v2-S1-4209f4d57513"
+    ],
+    [
+     "v2-S1-faff93e53b72"
+    ],
+    [
+     "v2-S1-3a33f8b49a31"
+    ]
+   ],
+   "status": "absent",
+   "unknown_answer_sources": 0
+  },
+  "N60": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N61": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N62": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N63": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N64": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N65": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N66": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N67": {
+   "error": true,
+   "groups": {
+    "unknown-store-m5": 1
+   },
+   "ids": [
+    "v2-S4-5e5b1f5d6ebd"
+   ],
+   "number": 1,
+   "ranks": [
+    [
+     "v2-S4-5e5b1f5d6ebd"
+    ]
+   ],
+   "status": "absent",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N68": {
+   "error": true,
+   "groups": {
+    "unknown-store-m6": 1
+   },
+   "ids": [
+    "v2-S4-3dedc922ea61"
+   ],
+   "number": 1,
+   "ranks": [
+    [
+     "v2-S4-3dedc922ea61"
+    ]
+   ],
+   "status": "absent",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N69": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N70": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N71": {
+   "error": true,
+   "ids": [
+    "v2-S4-0e33473fb98a",
+    "v2-S4-3b132f76f2e9",
+    "v2-S4-3dedc922ea61"
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  }
+ },
+ "gemma_first_naive": {
+  "N01": {
+   "error": true,
+   "groups": {
+    "unknown-store-m1": 34980.0,
+    "unknown-store-m2": 35980.0,
+    "unknown-store-m3": 36980.0
+   },
+   "ids": [
+    "v2-S4-28060f1503e4",
+    "v2-S4-c307ecebda52",
+    "v2-S4-e997efb6600e"
+   ],
+   "number": 3,
+   "ranks": [
+    [
+     "v2-S4-e997efb6600e"
+    ],
+    [
+     "v2-S4-28060f1503e4"
+    ],
+    [
+     "v2-S4-c307ecebda52"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N02": {
+   "error": true,
+   "groups": {
+    "S1": 62380.0,
+    "S2": 70390.0,
+    "S4": 48380.0
+   },
+   "status": "ok",
+   "stores": [
+    "S4",
+    "S1",
+    "S2"
+   ],
+   "unknown_answer_sources": 3
+  },
+  "N03": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N04": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N05": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N06": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N07": {
+   "error": true,
+   "groups": {
+    "S4": 3
+   },
+   "ids": [
+    "v2-S4-0e33473fb98a",
+    "v2-S4-d568c5841dad",
+    "v2-S4-e997efb6600e"
+   ],
+   "number": 3,
+   "ranks": [
+    [
+     "v2-S4-e997efb6600e"
+    ],
+    [
+     "v2-S4-0e33473fb98a"
+    ],
+    [
+     "v2-S4-d568c5841dad"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N08": {
+   "error": true,
+   "ids": [
+    "v2-S4-d568c5841dad"
+   ],
+   "ranks": [
+    [
+     "v2-S4-d568c5841dad"
+    ]
+   ],
+   "status": "absent",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N09": {
+   "error": true,
+   "groups": {
+    "S4": 47980
+   },
+   "status": "absent",
+   "stores": [
+    "S4",
+    "S2"
+   ],
+   "unknown_answer_sources": 2
+  },
+  "N10": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N11": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N12": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N13": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N14": {
+   "error": true,
+   "ids": [
+    "v2-S4-0e33473fb98a",
+    "v2-S4-28060f1503e4",
+    "v2-S4-9688877aa675",
+    "v2-S4-b5ee461a2b5b",
+    "v2-S4-e6d99a5a6091"
+   ],
+   "number": 5,
+   "ranks": [
+    [
+     "v2-S4-e6d99a5a6091",
+     "v2-S4-9688877aa675",
+     "v2-S4-b5ee461a2b5b",
+     "v2-S4-28060f1503e4",
+     "v2-S4-0e33473fb98a"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N15": {
+   "error": true,
+   "groups": {
+    "unknown-store-m1": 34980,
+    "unknown-store-m2": 35980,
+    "unknown-store-m3": 36980
+   },
+   "ids": [
+    "v2-S4-28060f1503e4",
+    "v2-S4-c307ecebda52",
+    "v2-S4-e997efb6600e"
+   ],
+   "ranks": [
+    [
+     "v2-S4-e997efb6600e"
+    ],
+    [
+     "v2-S4-28060f1503e4"
+    ],
+    [
+     "v2-S4-c307ecebda52"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N16": {
+   "error": true,
+   "groups": {
+    "S1": 2,
+    "S2": 1
+   },
+   "number": 3,
+   "ranks": [
+    [],
+    []
+   ],
+   "status": "ok",
+   "stores": [
+    "S1",
+    "S2"
+   ],
+   "unknown_answer_sources": 2
+  },
+  "N17": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N18": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N19": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N20": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N21": {
+   "ids": [
+    "v2-S4-457b15c0fd0e",
+    "v2-S4-a9929a13d4fc",
+    "v2-S4-e6d99a5a6091"
+   ],
+   "number": 3,
+   "ranks": [
+    [
+     "v2-S4-e6d99a5a6091",
+     "v2-S4-457b15c0fd0e",
+     "v2-S4-a9929a13d4fc"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N22": {
+   "error": true,
+   "groups": {
+    "unknown-store-m1": 30980.0,
+    "unknown-store-m2": 32980.0,
+    "unknown-store-m3": 34980.0
+   },
+   "ids": [
+    "v2-S4-91bf6112fae7"
+   ],
+   "number": 1,
+   "ranks": [
+    [
+     "v2-S4-91bf6112fae7"
+    ],
+    [
+     "v2-S4-9688877aa675"
+    ],
+    [
+     "v2-S4-e997efb6600e"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N23": {
+   "error": true,
+   "groups": {
+    "S1": 61750.0,
+    "S2": 69104.5,
+    "S4": 44188.0
+   },
+   "status": "ok",
+   "stores": [
+    "S4",
+    "S1",
+    "S2"
+   ],
+   "unknown_answer_sources": 3
+  },
+  "N24": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N25": {
+   "error": true,
+   "ids": [
+    "v2-S1-e077002fa5d7",
+    "v2-S2-d65f40ef3abd",
+    "v2-S4-e6d99a5a6091"
+   ],
+   "ranks": [
+    [
+     "v2-S4-e6d99a5a6091"
+    ],
+    [
+     "v2-S2-d65f40ef3abd"
+    ],
+    [
+     "v2-S1-e077002fa5d7"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4",
+    "S1",
+    "S2"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N26": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N27": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N28": {
+   "error": true,
+   "ids": [
+    "v2-S4-0e33473fb98a",
+    "v2-S4-3b132f76f2e9",
+    "v2-S4-457b15c0fd0e",
+    "v2-S4-d568c5841dad",
+    "v2-S4-e6d99a5a6091"
+   ],
+   "number": 5,
+   "ranks": [
+    [
+     "v2-S4-457b15c0fd0e",
+     "v2-S4-e6d99a5a6091",
+     "v2-S4-0e33473fb98a",
+     "v2-S4-3b132f76f2e9",
+     "v2-S4-d568c5841dad"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N29": {
+   "error": true,
+   "groups": {
+    "unknown-store-m1": 23480.0,
+    "unknown-store-m2": 24980.0,
+    "unknown-store-m3": 25480.0
+   },
+   "ids": [
+    "v2-S4-406bbb6abfc8",
+    "v2-S4-5e5b1f5d6ebd",
+    "v2-S4-a7329a35134c"
+   ],
+   "number": -1,
+   "ranks": [
+    [
+     "v2-S4-406bbb6abfc8"
+    ],
+    [
+     "v2-S4-5e5b1f5d6ebd"
+    ],
+    [
+     "v2-S4-a7329a35134c"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N30": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N31": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N32": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N33": {
+   "error": true,
+   "groups": {
+    "S5": 20499.0
+   },
+   "status": "ok",
+   "stores": [
+    "S5"
+   ],
+   "unknown_answer_sources": 1
+  },
+  "N34": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N35": {
+   "error": true,
+   "ids": [
+    "v2-S5-0495b26146e2",
+    "v2-S5-ef5fcda6dabd"
+   ],
+   "status": "absent",
+   "stores": [
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N36": {
+   "groups": {
+    "unknown-store-m1": 11990
+   },
+   "ids": [
+    "v2-S3-f361318bba4d"
+   ],
+   "number": 1,
+   "ranks": [
+    [
+     "v2-S3-f361318bba4d"
+    ],
+    [],
+    []
+   ],
+   "status": "absent",
+   "stores": [
+    "S3"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N37": {
+   "error": true,
+   "groups": {
+    "S1": 1,
+    "S3": 1,
+    "S5": 2
+   },
+   "number": 4,
+   "status": "ok",
+   "stores": [
+    "S1",
+    "S3",
+    "S5"
+   ],
+   "unknown_answer_sources": 3
+  },
+  "N38": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N39": {
+   "error": true,
+   "ids": [
+    "v2-S1-f6029f004703",
+    "v2-S5-ef5fcda6dabd"
+   ],
+   "ranks": [
+    [
+     "v2-S1-f6029f004703"
+    ],
+    [
+     "v2-S5-ef5fcda6dabd"
+    ]
+   ],
+   "status": "absent",
+   "stores": [
+    "S1",
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N40": {
+   "error": true,
+   "groups": {
+    "S1": 142999,
+    "S2": 50890,
+    "S5": 20999
+   },
+   "ranks": [
+    [],
+    [],
+    []
+   ],
+   "status": "ok",
+   "stores": [
+    "S1",
+    "S2",
+    "S5"
+   ],
+   "unknown_answer_sources": 3
+  },
+  "N41": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N42": {
+   "error": true,
+   "ids": [
+    "v2-S5-ef5fcda6dabd"
+   ],
+   "status": "absent",
+   "stores": [
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N43": {
+   "error": true,
+   "ids": [
+    "v2-S2-88f092b98823"
+   ],
+   "ranks": [
+    [
+     "v2-S2-88f092b98823"
+    ]
+   ],
+   "status": "absent",
+   "stores": [
+    "S2"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N44": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N45": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N46": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N47": {
+   "error": true,
+   "ids": [
+    "v2-S2-73c82730072b",
+    "v2-S4-dfd1c2a934b7"
+   ],
+   "ranks": [
+    [
+     "v2-S2-73c82730072b"
+    ],
+    [
+     "v2-S4-dfd1c2a934b7"
+    ]
+   ],
+   "status": "absent",
+   "stores": [
+    "S4",
+    "S2"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N48": {
+   "error": true,
+   "groups": {
+    "S2": 1,
+    "S4": 1
+   },
+   "number": 2,
+   "status": "ok",
+   "stores": [
+    "S4",
+    "S2"
+   ],
+   "unknown_answer_sources": 2
+  },
+  "N49": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N50": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N51": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N52": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N53": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N54": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N55": {
+   "error": true,
+   "groups": {
+    "unknown-store-m1": 63690,
+    "unknown-store-m2": 62980
+   },
+   "ids": [
+    "v2-S1-4340036cab3f",
+    "v2-S4-144b81be1d1c",
+    "v2-S5-c4971b4db7e5"
+   ],
+   "number": -1,
+   "ranks": [
+    [],
+    []
+   ],
+   "status": "absent",
+   "stores": [
+    "S4",
+    "S1",
+    "S5"
+   ],
+   "unknown_answer_sources": 3
+  },
+  "N56": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N57": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N58": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N59": {
+   "groups": {
+    "unknown-store-m1": 11331,
+    "unknown-store-m2": 12246,
+    "unknown-store-m3": 17090
+   },
+   "ids": [
+    "v2-S1-3a33f8b49a31",
+    "v2-S1-4209f4d57513",
+    "v2-S1-faff93e53b72"
+   ],
+   "ranks": [
+    [],
+    [
+     "v2-S1-faff93e53b72"
+    ],
+    [
+     "v2-S1-3a33f8b49a31"
+    ]
+   ],
+   "status": "absent",
+   "stores": [
+    "S1"
+   ],
+   "unknown_answer_sources": 1
+  },
+  "N60": {
+   "groups": {
+    "S1": 4
+   },
+   "number": 4,
+   "ranks": [
+    []
+   ],
+   "status": "ok",
+   "stores": [
+    "S1"
+   ],
+   "unknown_answer_sources": 1
+  },
+  "N61": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N62": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N63": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N64": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N65": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N66": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N67": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N68": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N69": {
+   "status": "absent",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N70": {
+   "error": true,
+   "ids": [
+    "v2-S4-0e33473fb98a",
+    "v2-S4-e997efb6600e"
+   ],
+   "ranks": [
+    [
+     "v2-S4-e997efb6600e"
+    ],
+    [
+     "v2-S4-0e33473fb98a"
+    ]
+   ],
+   "status": "absent",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N71": {
+   "error": true,
+   "status": "error",
+   "unknown_answer_sources": 0
+  }
+ },
+ "gemma_first_sql": {
+  "N01": {
+   "ids": [
+    "v2-S4-3b132f76f2e9",
+    "v2-S4-91bf6112fae7",
+    "v2-S4-9688877aa675",
+    "v2-S4-b5ee461a2b5b",
+    "v2-S4-e997efb6600e"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-3b132f76f2e9",
+     "v2-S4-91bf6112fae7"
+    ],
+    [
+     "v2-S4-b5ee461a2b5b",
+     "v2-S4-9688877aa675"
+    ],
+    [
+     "v2-S4-e997efb6600e"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N02": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N03": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N04": {
+   "ids": [
+    "v2-S4-0e33473fb98a",
+    "v2-S4-28a52bed82bf",
+    "v2-S4-d568c5841dad"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-d568c5841dad"
+    ],
+    [
+     "v2-S4-0e33473fb98a"
+    ],
+    [
+     "v2-S4-28a52bed82bf"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N05": {
+   "groups": {
+    "S4": 1
+   },
+   "plan_executed": 1,
+   "status": "ok",
+   "unknown_answer_sources": 0
+  },
+  "N06": {
+   "ids": [
+    "v2-S4-3b132f76f2e9",
+    "v2-S4-91bf6112fae7"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-3b132f76f2e9",
+     "v2-S4-91bf6112fae7"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N07": {
+   "ids": [
+    "v2-S4-3b132f76f2e9",
+    "v2-S4-91bf6112fae7"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-3b132f76f2e9",
+     "v2-S4-91bf6112fae7"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N08": {
+   "ids": [
+    "v2-S2-6078097263e8"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S2-6078097263e8"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S2"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N09": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N10": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N11": {
+   "plan_executed": 1,
+   "status": "absent",
+   "unknown_answer_sources": 0
+  },
+  "N12": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N13": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N14": {
+   "plan_executed": 1,
+   "status": "absent",
+   "unknown_answer_sources": 0
+  },
+  "N15": {
+   "ids": [
+    "v2-S4-28060f1503e4",
+    "v2-S4-3b132f76f2e9",
+    "v2-S4-91bf6112fae7",
+    "v2-S4-9688877aa675",
+    "v2-S4-b5ee461a2b5b"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-3b132f76f2e9",
+     "v2-S4-91bf6112fae7"
+    ],
+    [
+     "v2-S4-b5ee461a2b5b",
+     "v2-S4-9688877aa675"
+    ],
+    [
+     "v2-S4-28060f1503e4"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N16": {
+   "groups": {
+    "S1": 1,
+    "S2": 1,
+    "S4": 1
+   },
+   "plan_executed": 1,
+   "status": "ok",
+   "unknown_answer_sources": 0
+  },
+  "N17": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N18": {
+   "ids": [
+    "v2-S2-8d16b99d02ae",
+    "v2-S2-a86d8856d538",
+    "v2-S2-a9d8beefe54f"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S2-8d16b99d02ae"
+    ],
+    [
+     "v2-S2-a9d8beefe54f"
+    ],
+    [
+     "v2-S2-a86d8856d538"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S2"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N19": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N20": {
+   "ids": [
+    "v2-S4-457b15c0fd0e"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-457b15c0fd0e"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N21": {
+   "ids": [
+    "v2-S4-457b15c0fd0e"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-457b15c0fd0e"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N22": {
+   "ids": [
+    "v2-S4-91bf6112fae7",
+    "v2-S4-9688877aa675",
+    "v2-S4-e997efb6600e"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-91bf6112fae7"
+    ],
+    [
+     "v2-S4-9688877aa675"
+    ],
+    [
+     "v2-S4-e997efb6600e"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N23": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N24": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N25": {
+   "ids": [
+    "v2-S2-8d16b99d02ae",
+    "v2-S2-a9d8beefe54f",
+    "v2-S4-e6d99a5a6091"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S2-8d16b99d02ae"
+    ],
+    [
+     "v2-S2-a9d8beefe54f"
+    ],
+    [
+     "v2-S4-e6d99a5a6091"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4",
+    "S2"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N26": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N27": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N28": {
+   "ids": [
+    "v2-S4-3b132f76f2e9",
+    "v2-S4-91bf6112fae7"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-3b132f76f2e9",
+     "v2-S4-91bf6112fae7"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N29": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N30": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N31": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N32": {
+   "ids": [
+    "v2-S5-841f35db7f14",
+    "v2-S5-9e0fe9bca292",
+    "v2-S5-f36705fcd827"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S5-9e0fe9bca292"
+    ],
+    [
+     "v2-S5-841f35db7f14"
+    ],
+    [
+     "v2-S5-f36705fcd827"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N33": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N34": {
+   "ids": [
+    "v2-S1-223ab292c01e"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S1-223ab292c01e"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S1"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N35": {
+   "plan_executed": 1,
+   "status": "absent",
+   "unknown_answer_sources": 0
+  },
+  "N36": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N37": {
+   "groups": {
+    "S1": 1,
+    "S2": 1,
+    "S3": 1,
+    "S5": 1
+   },
+   "plan_executed": 1,
+   "status": "ok",
+   "unknown_answer_sources": 0
+  },
+  "N38": {
+   "number": 4,
+   "plan_executed": 1,
+   "status": "ok",
+   "unknown_answer_sources": 0
+  },
+  "N39": {
+   "ids": [
+    "v2-S1-f6029f004703",
+    "v2-S2-1813b37e778b",
+    "v2-S5-8c42d09aff04"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S1-f6029f004703"
+    ],
+    [
+     "v2-S5-8c42d09aff04"
+    ],
+    [
+     "v2-S2-1813b37e778b"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S1",
+    "S2",
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N40": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N41": {
+   "ids": [
+    "v2-S5-ef5fcda6dabd"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S5-ef5fcda6dabd"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N42": {
+   "plan_executed": 1,
+   "status": "absent",
+   "unknown_answer_sources": 0
+  },
+  "N43": {
+   "ids": [
+    "v2-S1-fad29518a0ab",
+    "v2-S2-1813b37e778b",
+    "v2-S2-88f092b98823"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S1-fad29518a0ab"
+    ],
+    [
+     "v2-S2-88f092b98823"
+    ],
+    [
+     "v2-S2-1813b37e778b"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S1",
+    "S2"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N44": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N45": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N46": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N47": {
+   "ids": [
+    "v2-S2-73c82730072b",
+    "v2-S4-dfd1c2a934b7",
+    "v2-S5-0c48325bbf6b"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S2-73c82730072b"
+    ],
+    [
+     "v2-S5-0c48325bbf6b"
+    ],
+    [
+     "v2-S4-dfd1c2a934b7"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4",
+    "S2",
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N48": {
+   "groups": {
+    "S2": 1,
+    "S4": 1
+   },
+   "plan_executed": 1,
+   "status": "ok",
+   "unknown_answer_sources": 0
+  },
+  "N49": {
+   "ids": [
+    "v2-S5-81f2e3206428"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S5-81f2e3206428"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N50": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N51": {
+   "ids": [
+    "v2-S1-4340036cab3f",
+    "v2-S4-144b81be1d1c",
+    "v2-S4-6f95307d7d63",
+    "v2-S4-dfe523d369cb",
+    "v2-S5-c4971b4db7e5"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-6f95307d7d63",
+     "v2-S4-144b81be1d1c"
+    ],
+    [
+     "v2-S1-4340036cab3f",
+     "v2-S5-c4971b4db7e5"
+    ],
+    [
+     "v2-S4-dfe523d369cb"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4",
+    "S1",
+    "S5"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N52": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N53": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N54": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N55": {
+   "plan_executed": 1,
+   "status": "absent",
+   "unknown_answer_sources": 0
+  },
+  "N56": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N57": {
+   "plan_executed": 1,
+   "status": "absent",
+   "unknown_answer_sources": 0
+  },
+  "N58": {
+   "plan_executed": 1,
+   "status": "absent",
+   "unknown_answer_sources": 0
+  },
+  "N59": {
+   "ids": [
+    "v2-S1-13475fc34d1b",
+    "v2-S1-4209f4d57513",
+    "v2-S1-99783977a02a"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S1-4209f4d57513"
+    ],
+    [
+     "v2-S1-13475fc34d1b"
+    ],
+    [
+     "v2-S1-99783977a02a"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S1"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N60": {
+   "groups": {
+    "S1": 6
+   },
+   "plan_executed": 1,
+   "status": "ok",
+   "unknown_answer_sources": 0
+  },
+  "N61": {
+   "number": 2,
+   "plan_executed": 1,
+   "status": "ok",
+   "unknown_answer_sources": 0
+  },
+  "N62": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N63": {
+   "ids": [
+    "v2-S1-58db2a77ed47",
+    "v2-S1-79e0d9f076ff",
+    "v2-S3-211db6d26ec0"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S1-58db2a77ed47"
+    ],
+    [
+     "v2-S3-211db6d26ec0"
+    ],
+    [
+     "v2-S1-79e0d9f076ff"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S1",
+    "S3"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N64": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N65": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N66": {
+   "ids": [
+    "v2-S4-0e33473fb98a",
+    "v2-S4-28060f1503e4",
+    "v2-S4-28a52bed82bf",
+    "v2-S4-3b132f76f2e9",
+    "v2-S4-3dedc922ea61",
+    "v2-S4-457b15c0fd0e",
+    "v2-S4-91bf6112fae7",
+    "v2-S4-9688877aa675",
+    "v2-S4-a561c8f25c1d",
+    "v2-S4-a9929a13d4fc",
+    "v2-S4-b5ee461a2b5b",
+    "v2-S4-baa4bcc8699b",
+    "v2-S4-c307ecebda52",
+    "v2-S4-d568c5841dad",
+    "v2-S4-e6d99a5a6091",
+    "v2-S4-e997efb6600e"
+   ],
+   "plan_executed": 1,
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N67": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N68": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  },
+  "N69": {
+   "ids": [
+    "v2-S4-144b81be1d1c",
+    "v2-S4-6f95307d7d63",
+    "v2-S4-dfe523d369cb"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-6f95307d7d63",
+     "v2-S4-144b81be1d1c"
+    ],
+    [
+     "v2-S4-dfe523d369cb"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N70": {
+   "ids": [
+    "v2-S4-5e5b1f5d6ebd",
+    "v2-S4-a7329a35134c"
+   ],
+   "plan_executed": 1,
+   "ranks": [
+    [
+     "v2-S4-5e5b1f5d6ebd"
+    ],
+    [
+     "v2-S4-a7329a35134c"
+    ]
+   ],
+   "status": "ok",
+   "stores": [
+    "S4"
+   ],
+   "unknown_answer_sources": 0
+  },
+  "N71": {
+   "error": true,
+   "plan_executed": 0,
+   "status": "error",
+   "unknown_answer_sources": 0
+  }
+ }
+}

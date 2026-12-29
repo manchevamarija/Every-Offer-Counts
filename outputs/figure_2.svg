@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="404" font-family="sans-serif" font-size="15"><rect width="100%" height="100%" fill="white"/><text x="16" y="26">Figure 2   |   Outcomes per 71 questions</text>
+<text x="12" y="62">first_sql</text>
+<rect x="165" y="45" width="368" height="23" fill="#147565"/>
+<rect x="533" y="45" width="168" height="23" fill="#52648b"/>
+<rect x="701" y="45" width="32" height="23" fill="#a13532"/>
+<text x="745" y="62">46 / 21 / 4</text>
+<text x="12" y="97">first_naive</text>
+<rect x="165" y="80" width="72" height="23" fill="#147565"/>
+<rect x="237" y="80" width="496" height="23" fill="#52648b"/>
+<rect x="733" y="80" width="0" height="23" fill="#a13532"/>
+<text x="745" y="97">9 / 62 / 0</text>
+<text x="12" y="132">first_mix</text>
+<rect x="165" y="115" width="64" height="23" fill="#147565"/>
+<rect x="229" y="115" width="504" height="23" fill="#52648b"/>
+<rect x="733" y="115" width="0" height="23" fill="#a13532"/>
+<text x="745" y="132">8 / 63 / 0</text>
+<text x="12" y="167">gemma_first_sql</text>
+<rect x="165" y="150" width="136" height="23" fill="#147565"/>
+<rect x="301" y="150" width="176" height="23" fill="#52648b"/>
+<rect x="477" y="150" width="256" height="23" fill="#a13532"/>
+<text x="745" y="167">17 / 22 / 32</text>
+<text x="12" y="202">gemma_first_naive</text>
+<rect x="165" y="185" width="8" height="23" fill="#147565"/>
+<rect x="173" y="185" width="224" height="23" fill="#52648b"/>
+<rect x="397" y="185" width="336" height="23" fill="#a13532"/>
+<text x="745" y="202">1 / 28 / 42</text>
+<text x="12" y="237">gemma_first_mix</text>
+<rect x="165" y="220" width="0" height="23" fill="#147565"/>
+<rect x="165" y="220" width="160" height="23" fill="#52648b"/>
+<rect x="325" y="220" width="408" height="23" fill="#a13532"/>
+<text x="745" y="237">0 / 20 / 51</text>
+<text x="12" y="272">main_sql</text>
+<rect x="165" y="255" width="352" height="23" fill="#147565"/>
+<rect x="517" y="255" width="184" height="23" fill="#52648b"/>
+<rect x="701" y="255" width="32" height="23" fill="#a13532"/>
+<text x="745" y="272">44 / 23 / 4</text>
+<text x="12" y="307">main_naive</text>
+<rect x="165" y="290" width="104" height="23" fill="#147565"/>
+<rect x="269" y="290" width="464" height="23" fill="#52648b"/>
+<rect x="733" y="290" width="0" height="23" fill="#a13532"/>
+<text x="745" y="307">13 / 58 / 0</text>
+<text x="12" y="342">main_mix</text>
+<rect x="165" y="325" width="136" height="23" fill="#147565"/>
+<rect x="301" y="325" width="424" height="23" fill="#52648b"/>
+<rect x="725" y="325" width="8" height="23" fill="#a13532"/>
+<text x="745" y="342">17 / 53 / 1</text>
+<text x="15" y="386">Left to right and counts: exact / incorrect usable / unusable</text></svg>
